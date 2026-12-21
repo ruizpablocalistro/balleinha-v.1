@@ -1,0 +1,745 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-21T11:36:55.960Z",
+  "brand": {
+    "displayName": "BALLEINHA",
+    "catalogEdition": "CATÁLOGO 2027",
+    "spellingNote": "Logotipo e catálogo enviados utilizam BALLEINHA (dois L). Divergência histórica BALEINHA vs BALLEINHA registrada para confirmação do proprietário.",
+    "whatsappDisplay": "(14) 99689-3302",
+    "whatsappHref": "https://wa.me/5514996893302",
+    "instagramHandle": "@balleinha_ourinhos",
+    "instagramHref": "https://www.instagram.com/balleinha_ourinhos/",
+    "logoTransparent": "/media/brand/logo-balleinha.webp",
+    "logoOriginal": "/media/brand/logo-balleinha-original.webp"
+  },
+  "totalProducts": 17,
+  "qualitySummary": {
+    "highFidelity": 13,
+    "needsCleanPackshot": 2,
+    "partiallyOccluded": 2,
+    "needsTechnicalConfirmation": 2
+  },
+  "products": [
+    {
+      "id": "bal-01",
+      "slug": "7-belo",
+      "name": "7 Belo",
+      "variant": "Clássico",
+      "category": "Frutas Vermelhas & Cremosos",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 2,
+      "sourceFile": "assets/originals/products/original_7_belo.jpg",
+      "images": {
+        "original": "/media/products/7-belo/source.webp",
+        "originalAlt": "/media/products/7-belo/source-alt.webp",
+        "cutout": "/media/products/7-belo/cutout.webp",
+        "studio": "/media/products/7-belo/studio.webp",
+        "catalogPage": "/media/catalog/page-02.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-berry.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#E8257A",
+        "secondary": "#FF78B4",
+        "glow": "rgba(232,37,122,0.42)",
+        "bgTint": "#2B091A"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 2 e arte individual original).",
+      "tagline": "Perfil rosado cremoso de assinatura icônica no catálogo BALLEINHA.",
+      "description": "Apresentação oficial de 500 ml com teor alcoólico de 9% vol. Servir bem gelado e agitar antes de beber, conforme instrução do rótulo original.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": true,
+      "featuredRank": 2,
+      "discrepancies": [
+        "Nome 7 Belo sinalizado para avaliação jurídica de propriedade intelectual e CONAR antes da publicação comercial."
+      ]
+    },
+    {
+      "id": "bal-02",
+      "slug": "maracuja-com-tequila",
+      "name": "Maracujá com Tequila",
+      "variant": "Com Tequila",
+      "category": "Linha Tequila",
+      "spiritBase": "Com Tequila",
+      "originPage": 2,
+      "sourceFile": "assets/originals/products/original_maracuja_vodka_tequila.jpg",
+      "images": {
+        "original": "/media/products/maracuja-com-tequila/source.webp",
+        "originalAlt": "/media/products/maracuja-com-tequila/source-alt.webp",
+        "cutout": "/media/products/maracuja-com-tequila/cutout.webp",
+        "studio": "/media/products/maracuja-com-tequila/studio.webp",
+        "catalogPage": "/media/catalog/page-02.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#F5B731",
+        "secondary": "#FFE082",
+        "glow": "rgba(245,183,49,0.42)",
+        "bgTint": "#291B04"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 2 e arte duo original).",
+      "tagline": "Luminosidade dourada com intensidade cítrica na linha Com Tequila.",
+      "description": "Bebida alcoólica mista de 500 ml e 9% vol. da coleção Com Tequila. Agite antes de beber e aprecie bem gelada.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": true,
+      "featuredRank": 3,
+      "discrepancies": [
+        "Variação visual de rótulo detectada: PDF pág. 2 exibe ilustração com sombrero; arte individual duo não exibe sombrero. Ambas preservadas sem alteração."
+      ]
+    },
+    {
+      "id": "bal-03",
+      "slug": "morango-com-tequila",
+      "name": "Morango com Tequila",
+      "variant": "Com Tequila",
+      "category": "Linha Tequila",
+      "spiritBase": "Com Tequila",
+      "originPage": 2,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 2)",
+      "images": {
+        "original": "/media/products/morango-com-tequila/source.webp",
+        "originalAlt": "/media/products/morango-com-tequila/source-alt.webp",
+        "cutout": "/media/products/morango-com-tequila/cutout.webp",
+        "studio": "/media/products/morango-com-tequila/studio.webp",
+        "catalogPage": "/media/catalog/page-02.webp"
+      },
+      "video": {
+        "status": "held_for_regulatory_review",
+        "keyframe": "/media/studio/editorial-berry.webp",
+        "note": "Vídeo original fornecido preservado em assets/originals/videos/ e retido até revisão CONAR (mascote animado)."
+      },
+      "palette": {
+        "primary": "#F42A78",
+        "secondary": "#FF85B3",
+        "glow": "rgba(244,42,120,0.46)",
+        "bgTint": "#2E0719"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 2 e arte promocional original).",
+      "tagline": "Assinatura visual de destaque da coleção BALLEINHA em 500 ml.",
+      "description": "Bebida alcoólica mista sabor Morango com Tequila, 500 ml e 9% vol. Embalagem frontal integralmente preservada a partir do catálogo oficial.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": true,
+      "featuredRank": 1,
+      "discrepancies": [
+        "Vídeo original MP4 deste sabor (WhatsApp_Video_2026-12-17) retido em revisão CONAR por conter animação do mascote baleia."
+      ]
+    },
+    {
+      "id": "bal-04",
+      "slug": "uva",
+      "name": "Uva",
+      "variant": "Clássico",
+      "category": "Frutas & Tropicais",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 3,
+      "sourceFile": "assets/originals/products/original_uva.jpg",
+      "images": {
+        "original": "/media/products/uva/source.webp",
+        "originalAlt": "/media/products/uva/source-alt.webp",
+        "cutout": "/media/products/uva/cutout.webp",
+        "studio": "/media/products/uva/studio.webp",
+        "catalogPage": "/media/catalog/page-03.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-berry.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#9D4EDD",
+        "secondary": "#D09BFF",
+        "glow": "rgba(157,78,221,0.44)",
+        "bgTint": "#1B092E"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 3 e arte individual original).",
+      "tagline": "Tonalidade violeta profunda em contraste com gelo e iluminação de estúdio.",
+      "description": "Bebida alcoólica mista sabor Uva em embalagem de 500 ml e 9% vol. Servir bem gelada e agitar antes de beber.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": true,
+      "featuredRank": 5,
+      "discrepancies": []
+    },
+    {
+      "id": "bal-05",
+      "slug": "tropical",
+      "name": "Tropical",
+      "variant": "Clássico",
+      "category": "Frutas & Tropicais",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 3,
+      "sourceFile": "assets/originals/products/original_tropical.jpg",
+      "images": {
+        "original": "/media/products/tropical/source.webp",
+        "originalAlt": "/media/products/tropical/source-alt.webp",
+        "cutout": "/media/products/tropical/cutout.webp",
+        "studio": "/media/products/tropical/studio.webp",
+        "catalogPage": "/media/catalog/page-03.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#F59E0B",
+        "secondary": "#FDE68A",
+        "glow": "rgba(245,158,11,0.42)",
+        "bgTint": "#291904"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 3 e arte individual original).",
+      "tagline": "Vibração solar e acabamento dourado no portfólio de frutas tropicais.",
+      "description": "Bebida alcoólica mista sabor Tropical, 500 ml e 9% vol., extraída diretamente do material oficial da marca.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": []
+    },
+    {
+      "id": "bal-06",
+      "slug": "espanhola-de-vinho",
+      "name": "Espanhola de Vinho",
+      "variant": "Especial de Vinho",
+      "category": "Especiais & Vinho",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 3,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 3)",
+      "images": {
+        "original": "/media/products/espanhola-de-vinho/source.webp",
+        "originalAlt": "/media/products/espanhola-de-vinho/source-alt.webp",
+        "cutout": "/media/products/espanhola-de-vinho/cutout.webp",
+        "studio": "/media/products/espanhola-de-vinho/studio.webp",
+        "catalogPage": "/media/catalog/page-03.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-berry.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#C81D77",
+        "secondary": "#F472B6",
+        "glow": "rgba(200,29,119,0.44)",
+        "bgTint": "#26081B"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "Em conferência (6% / 9% vol.)",
+      "abvConfirmed": false,
+      "abvNote": "DIVERGÊNCIA REGISTRADA: Catálogo PDF pág. 3 informa 9% VOL; arte individual original informa 6% vol. Aguardando confirmação do proprietário.",
+      "tagline": "Releitura engarrafada de Espanhola de Vinho em acabamento rubi acetinado.",
+      "description": "Bebida alcoólica mista de 500 ml presente na página 3 do catálogo oficial. Nota de transparência: há divergência de teor alcoólico entre o catálogo (9% vol.) e a arte avulsa (6% vol.), aguardando validação técnica final.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "needs_technical_confirmation",
+      "featured": true,
+      "featuredRank": 6,
+      "discrepancies": [
+        "Divergência técnica de teor alcoólico: PDF pág. 3 exibe 9% VOL enquanto original_espanhola_de_vinho.jpg exibe 6% vol."
+      ]
+    },
+    {
+      "id": "bal-07",
+      "slug": "ninho",
+      "name": "Ninho",
+      "variant": "Cremoso",
+      "category": "Frutas Vermelhas & Cremosos",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 4,
+      "sourceFile": "assets/originals/products/original_ninho.jpg",
+      "images": {
+        "original": "/media/products/ninho/source.webp",
+        "originalAlt": "/media/products/ninho/source-alt.webp",
+        "cutout": "/media/products/ninho/cutout.webp",
+        "studio": "/media/products/ninho/studio.webp",
+        "catalogPage": "/media/catalog/page-04.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#E8C374",
+        "secondary": "#FFF3C4",
+        "glow": "rgba(232,195,116,0.38)",
+        "bgTint": "#241C0B"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 4 e arte individual original).",
+      "tagline": "Textura cremosa em tonalidade champanhe suave na coleção BALLEINHA.",
+      "description": "Bebida alcoólica mista sabor Ninho em garrafa de 500 ml e 9% vol. Agite antes de beber e mantenha refrigerada.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": [
+        "Nome Ninho sinalizado para avaliação de propriedade intelectual e CONAR antes da publicação comercial."
+      ]
+    },
+    {
+      "id": "bal-08",
+      "slug": "pina-colada",
+      "name": "Piña Colada",
+      "variant": "Coquetel Clássico",
+      "category": "Frutas & Tropicais",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 4,
+      "sourceFile": "assets/originals/products/original_pina_colada.jpg",
+      "images": {
+        "original": "/media/products/pina-colada/source.webp",
+        "originalAlt": "/media/products/pina-colada/source-alt.webp",
+        "cutout": "/media/products/pina-colada/cutout.webp",
+        "studio": "/media/products/pina-colada/studio.webp",
+        "catalogPage": "/media/catalog/page-04.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#F3C65F",
+        "secondary": "#FEF0C7",
+        "glow": "rgba(243,198,95,0.42)",
+        "bgTint": "#261D09"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 4 e fotografia de estúdio individual).",
+      "tagline": "Clássico de coquetelaria tropical em apresentação pronta de 500 ml.",
+      "description": "Bebida alcoólica mista sabor Piña Colada (500 ml · 9% vol.), com registro fotográfico de alta nitidez fornecido pelo proprietário.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": true,
+      "featuredRank": 4,
+      "discrepancies": []
+    },
+    {
+      "id": "bal-09",
+      "slug": "acai-com-tequila",
+      "name": "Açaí com Tequila",
+      "variant": "Com Tequila",
+      "category": "Linha Tequila",
+      "spiritBase": "Com Tequila",
+      "originPage": 4,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 4)",
+      "images": {
+        "original": "/media/products/acai-com-tequila/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/acai-com-tequila/cutout.webp",
+        "studio": "/media/products/acai-com-tequila/studio.webp",
+        "catalogPage": "/media/catalog/page-04.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-berry.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#8B3DFF",
+        "secondary": "#C49BFF",
+        "glow": "rgba(139,61,255,0.44)",
+        "bgTint": "#19092C"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo frontal desobstruído (PDF pág. 4).",
+      "tagline": "Contraste intenso entre açaí profundo e assinatura Com Tequila.",
+      "description": "Bebida alcoólica mista sabor Açaí com Tequila, 500 ml e 9% vol., extraída em primeiro plano da página 4 do catálogo oficial.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": []
+    },
+    {
+      "id": "bal-10",
+      "slug": "lactobacilos-loucos",
+      "name": "Lactobacilos Loucos",
+      "variant": "Especial Cremoso",
+      "category": "Frutas Vermelhas & Cremosos",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 5,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 5)",
+      "images": {
+        "original": "/media/products/lactobacilos-loucos/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/lactobacilos-loucos/cutout.webp",
+        "studio": "/media/products/lactobacilos-loucos/studio.webp",
+        "catalogPage": "/media/catalog/page-05.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#F3C757",
+        "secondary": "#FFF0B3",
+        "glow": "rgba(243,199,87,0.38)",
+        "bgTint": "#241B08"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 5, após conversão CMYK→sRGB).",
+      "tagline": "Sabor especial de assinatura cremosa no catálogo BALLEINHA 2027.",
+      "description": "Bebida alcoólica mista de 500 ml e 9% vol. Extraída da página 5 do catálogo oficial; recomendada captura fotográfica individual futura para remoção da leve sobreposição inferior.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "needs_clean_packshot",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": [
+        "Qualidade de imagem: base inferior direita levemente sobreposta pela garrafa frontal no PDF pág. 5 (classificado como needs_clean_packshot).",
+        "Nome sinalizado para revisão regulatória CONAR."
+      ]
+    },
+    {
+      "id": "bal-11",
+      "slug": "marulinha",
+      "name": "Marulinha",
+      "variant": "Especial Cremoso",
+      "category": "Especiais & Vinho",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 5,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 5)",
+      "images": {
+        "original": "/media/products/marulinha/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/marulinha/cutout.webp",
+        "studio": "/media/products/marulinha/studio.webp",
+        "catalogPage": "/media/catalog/page-05.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#D9823B",
+        "secondary": "#F7C28D",
+        "glow": "rgba(217,130,59,0.42)",
+        "bgTint": "#261407"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 5, após conversão CMYK→sRGB).",
+      "tagline": "Tonalidade caramelo-âmbar inspirada em licores cremosos noturnos.",
+      "description": "Bebida alcoólica mista sabor Marulinha, 500 ml e 9% vol. Extraída da página 5 do catálogo oficial; recomendada foto isolada de estúdio em atualização futura.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "needs_clean_packshot",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": [
+        "Qualidade de imagem: borda esquerda inferior levemente sobreposta pela garrafa Blue Ice no PDF pág. 5 (classificado como needs_clean_packshot)."
+      ]
+    },
+    {
+      "id": "bal-12",
+      "slug": "coco",
+      "name": "Coco",
+      "variant": "Clássico Cremoso",
+      "category": "Frutas Vermelhas & Cremosos",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 5,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 5)",
+      "images": {
+        "original": "/media/products/coco/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/coco/cutout.webp",
+        "studio": "/media/products/coco/studio.webp",
+        "catalogPage": "/media/catalog/page-05.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/ice-studio.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#E5DFD3",
+        "secondary": "#FFFFFF",
+        "glow": "rgba(229,223,211,0.34)",
+        "bgTint": "#1C1A17"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo desobstruído (PDF pág. 5, após conversão CMYK→sRGB).",
+      "tagline": "Estética marfim acetinada com iluminação prateada e reflexos frios.",
+      "description": "Bebida alcoólica mista sabor Coco, 500 ml e 9% vol., extraída em visão frontal integral da página 5 do catálogo oficial.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": []
+    },
+    {
+      "id": "bal-13",
+      "slug": "blue-ice",
+      "name": "Blue Ice",
+      "variant": "Glacial",
+      "category": "Glacial & Refrescantes",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 5,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 5)",
+      "images": {
+        "original": "/media/products/blue-ice/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/blue-ice/cutout.webp",
+        "studio": "/media/products/blue-ice/studio.webp",
+        "catalogPage": "/media/catalog/page-05.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/ice-studio.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#38BDF8",
+        "secondary": "#BAE6FD",
+        "glow": "rgba(56,189,248,0.46)",
+        "bgTint": "#051B2E"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo frontal desobstruído (PDF pág. 5, após conversão CMYK→sRGB).",
+      "tagline": "Frescor glacial em azul safira com estética de gelo cristalino.",
+      "description": "Bebida alcoólica mista Blue Ice em 500 ml e 9% vol., destaque frontal da página 5 do catálogo oficial.",
+      "servingNote": "Agite antes de beber · Servir bem gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": true,
+      "featuredRank": 7,
+      "discrepancies": []
+    },
+    {
+      "id": "bal-14",
+      "slug": "morango-com-vodka",
+      "name": "Morango com Vodka",
+      "variant": "Com Vodka",
+      "category": "Linha Vodka",
+      "spiritBase": "Com Vodka",
+      "originPage": 6,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 6)",
+      "images": {
+        "original": "/media/products/morango-com-vodka/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/morango-com-vodka/cutout.webp",
+        "studio": "/media/products/morango-com-vodka/studio.webp",
+        "catalogPage": "/media/catalog/page-06.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-berry.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#F43F80",
+        "secondary": "#FDA4AF",
+        "glow": "rgba(244,63,128,0.42)",
+        "bgTint": "#2B0818"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (PDF pág. 6; última letra de \"ml\" parcialmente coberta pela garrafa frontal).",
+      "tagline": "Versão Com Vodka do perfil de morango na linha BALLEINHA.",
+      "description": "Bebida alcoólica mista Morango com Vodka (500 ml · 9% vol.). Preservada exatamente conforme a página 6 do catálogo sem reconstrução artificial da área sobreposta.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "partially_occluded_in_catalog",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": [
+        "Oclusão parcial no PDF pág. 6 pela tampa/ombro de Maracujá com Vodka. Classificado como partially_occluded_in_catalog (solicitar foto individual ao proprietário)."
+      ]
+    },
+    {
+      "id": "bal-15",
+      "slug": "maracuja-com-vodka",
+      "name": "Maracujá com Vodka",
+      "variant": "Com Vodka",
+      "category": "Linha Vodka",
+      "spiritBase": "Com Vodka",
+      "originPage": 6,
+      "sourceFile": "assets/originals/products/original_maracuja_vodka_tequila.jpg",
+      "images": {
+        "original": "/media/products/maracuja-com-vodka/source.webp",
+        "originalAlt": "/media/products/maracuja-com-vodka/source-alt.webp",
+        "cutout": "/media/products/maracuja-com-vodka/cutout.webp",
+        "studio": "/media/products/maracuja-com-vodka/studio.webp",
+        "catalogPage": "/media/catalog/page-06.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#FACC15",
+        "secondary": "#FEF08A",
+        "glow": "rgba(250,204,21,0.42)",
+        "bgTint": "#292104"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo (arte duo original e PDF pág. 6).",
+      "tagline": "Equilíbrio cítrico dourado na variação Com Vodka de 500 ml.",
+      "description": "Bebida alcoólica mista sabor Maracujá com Vodka, 500 ml e 9% vol., extraída em alta definição da arte oficial duo da marca.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": [
+        "Microtexto de arroba no PDF pág. 6 apresenta artefato de impressão (@RALLENHA_OURINHOS); utilizamos a foto duo oficial onde @BALLEINHA_OURINHOS está 100% legível."
+      ]
+    },
+    {
+      "id": "bal-16",
+      "slug": "abacaxi",
+      "name": "Abacaxi",
+      "variant": "Clássico",
+      "category": "Frutas & Tropicais",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 6,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 6)",
+      "images": {
+        "original": "/media/products/abacaxi/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/abacaxi/cutout.webp",
+        "studio": "/media/products/abacaxi/studio.webp",
+        "catalogPage": "/media/catalog/page-06.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#EAB308",
+        "secondary": "#FDE047",
+        "glow": "rgba(234,179,8,0.42)",
+        "bgTint": "#261D04"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "Em conferência (rótulo ocluso)",
+      "abvConfirmed": false,
+      "abvNote": "Dígito do teor alcoólico parcialmente encoberto no PDF pág. 6 pela garrafa Chocotela (visível \"% vol. 500 ml\"). Aguardando foto individual sem oclusão.",
+      "tagline": "Perfil tropical dourado de Abacaxi na linha de 500 ml.",
+      "description": "Bebida alcoólica mista sabor Abacaxi (500 ml) presente na página 6 do catálogo. Mantida fiel ao arquivo original sem reconstrução artificial da área parcialmente encoberta.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "partially_occluded_in_catalog",
+      "approvalStatus": "needs_technical_confirmation",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": [
+        "Oclusão parcial esquerda do rótulo no PDF pág. 6 pelo gargalo de Chocotela (cobrindo parcialmente \"B\" de BALLEINHA, \"A\" de ABACAXI e o dígito antes de \"% vol.\").",
+        "Teor alcoólico marcado como \"Em conferência\" em respeito à Regra 04 e Seção 06 (não assumir automaticamente 9% sem leitura integral do rótulo)."
+      ]
+    },
+    {
+      "id": "bal-17",
+      "slug": "chocotela",
+      "name": "Chocotela",
+      "variant": "Especial Cremoso",
+      "category": "Especiais & Vinho",
+      "spiritBase": "Bebida Alcoólica Mista",
+      "originPage": 6,
+      "sourceFile": "assets/originals/catalog/CATALOGO_02_compresso.pdf (Página 6)",
+      "images": {
+        "original": "/media/products/chocotela/source.webp",
+        "originalAlt": null,
+        "cutout": "/media/products/chocotela/cutout.webp",
+        "studio": "/media/products/chocotela/studio.webp",
+        "catalogPage": "/media/catalog/page-06.webp"
+      },
+      "video": {
+        "status": "prompt_and_keyframe_ready",
+        "keyframe": "/media/studio/editorial-golden.webp",
+        "note": "Roteiro, especificações de câmera e prompt Veo documentados em docs/prompts/05-cinematic-video-engine.md."
+      },
+      "palette": {
+        "primary": "#B4693A",
+        "secondary": "#E5B28A",
+        "glow": "rgba(180,105,58,0.42)",
+        "bgTint": "#211108"
+      },
+      "volumeMl": 500,
+      "volumeConfirmed": true,
+      "abvDisplay": "9% vol.",
+      "abvConfirmed": true,
+      "abvNote": "Confirmado em rótulo frontal desobstruído (PDF pág. 6).",
+      "tagline": "Tonalidade cacau-avelã encorpada em contraste com obsidiana e luz âmbar.",
+      "description": "Bebida alcoólica mista sabor Chocotela em embalagem de 500 ml e 9% vol., extraída integralmente em primeiro plano da página 6 do catálogo oficial.",
+      "servingNote": "Agite antes de beber · Servir gelado",
+      "qualityStatus": "high_fidelity",
+      "approvalStatus": "pending_brand_and_legal_review",
+      "featured": false,
+      "featuredRank": null,
+      "discrepancies": [
+        "Nome Chocotela sinalizado para revisão jurídica de marca e CONAR antes da publicação comercial."
+      ]
+    }
+  ]
+}
