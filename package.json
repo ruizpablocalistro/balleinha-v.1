@@ -2,6 +2,9 @@
   "name": "balleinha-experience",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "description": "BALLEINHA EXPERIENCE — Premium Liquid Studio Institutional Website",
   "scripts": {
     "dev": "next dev",
@@ -16,7 +19,6 @@
     "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "@fontsource-variable/syne": "^5.3.1",
-    "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "clsx": "^2.1.1",
     "gsap": "^3.15.1",
